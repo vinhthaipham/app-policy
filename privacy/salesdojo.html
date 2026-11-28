@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sales Dojo — Chính sách quyền riêng tư</title>
+<style>
+  :root { color-scheme: light dark; --ink: #16181d; --dim: #5b6372; --line: #d9dde4; --bg: #ffffff; }
+  @media (prefers-color-scheme: dark) { :root { --ink: #e8eaee; --dim: #a0a8b6; --line: #2b3038; --bg: #121419; } }
+  body { background: var(--bg); color: var(--ink); margin: 0 auto; padding: 32px 16px 72px; max-width: 46rem;
+         font: 16px/1.65 -apple-system, "Segoe UI", Roboto, system-ui, sans-serif; }
+  h1 { font-size: 1.6rem; margin: 0 0 4px; }
+  h2 { font-size: 1.1rem; margin: 32px 0 8px; }
+  p, li { margin: 8px 0; }
+  .sub { color: var(--dim); margin: 0 0 24px; }
+  table { border-collapse: collapse; width: 100%; margin: 12px 0; }
+  th, td { border: 1px solid var(--line); padding: 8px 10px; text-align: left; vertical-align: top; }
+  th { font-weight: 600; }
+  code { background: color-mix(in srgb, var(--ink) 8%, transparent); padding: 1px 5px; border-radius: 4px; }
+  hr { border: 0; border-top: 1px solid var(--line); margin: 48px 0 24px; }
+  .en { color: var(--dim); }
+</style>
+</head>
+<body>
+
+<h1>Chính sách quyền riêng tư — Sales Dojo</h1>
+<p class="sub">Áp dụng cho ứng dụng <code>com.vinhthaipham.salesdojo</code> trên iOS và <code>com.btnmedia.dojo</code> trên Android, và cho bản web cùng dịch vụ. Cập nhật: 28/11/2026.</p>
+
+<p>Sales Dojo là phần mềm luyện tập dành cho người bán giải pháp hạ tầng doanh nghiệp: bạn nói chuyện với một khách hàng <strong>tổng hợp</strong> do mô hình ngôn ngữ đóng vai, rồi được tổng kết lại những gì khai thác được. Ứng dụng do cá nhân Phạm Vĩnh Thái làm và phát hành, dùng cho chương trình đào tạo nội bộ. Liên hệ: <a href="mailto:vinhthaipham@gmail.com">vinhthaipham@gmail.com</a>.</p>
+
+<h2>1. Vào bằng mã mời, không đăng ký</h2>
+<p>Không có đăng ký tài khoản, không có mật khẩu, không đăng nhập bằng Google/Apple/Facebook. Bạn vào bằng <em>mã mời của lớp</em> do người phụ trách lớp phát, cộng một <em>tên hiển thị</em> do bạn tự đặt. Tên đó có thể là bất cứ gì; nó chỉ dùng để bạn nhận ra kết quả của mình và hiện trong bảng xếp hạng của chính lớp bạn.</p>
+<p>Chúng tôi không hỏi và không thu thập email, số điện thoại, danh bạ, hay bất kỳ định danh nào của thiết bị.</p>
+
+<h2>2. Những gì được lưu, và ở đâu</h2>
+<p>Máy chủ của chương trình (đặt tại Việt Nam, do chính tác giả vận hành) lưu:</p>
+<ul>
+  <li>tên hiển thị bạn tự đặt và lớp bạn thuộc về;</li>
+  <li>kết quả từng bài: điểm, số dữ kiện khai thác được, lỗi mắc phải, bối cảnh và thị trường đã chơi;</li>
+  <li>bản đề xuất giải pháp bạn viết trong bài, để chấm điểm.</li>
+</ul>
+<p>Trên máy bạn, ứng dụng chỉ giữ <strong>mã phiên đăng nhập</strong> và lựa chọn ngôn ngữ/thị trường gần nhất.</p>
+<p><strong>Nội dung cuộc thoại đang diễn ra chỉ nằm trong bộ nhớ tạm của máy chủ</strong> cho tới khi bài kết thúc; khởi động lại dịch vụ là mất. Nó không được ghi vào nhật ký lâu dài.</p>
+
+<h2>3. Micro và nhận dạng giọng nói</h2>
+<p>Bạn có thể <em>gõ</em> hoặc <em>nói</em> câu của mình. Nếu bạn chọn nói, đường đi của tiếng nói <strong>khác nhau giữa ba bản</strong>, nên nói rõ cả ba:</p>
+<table>
+  <tr><th>Bản</th><th>Tiếng nói đi đâu</th></tr>
+  <tr><td>iPhone</td><td>Nhận dạng chạy <strong>ngay trên máy</strong> (<code>SFSpeechRecognizer</code>, chế độ trên-máy). Chỉ phần <em>chữ</em> rời khỏi điện thoại.</td></tr>
+  <tr><td>Android</td><td>Như trên, bằng bộ nhận dạng trên máy của hệ điều hành. Chỉ phần chữ được gửi đi.</td></tr>
+  <tr><td>Bản web</td><td>Trình duyệt tự nhận dạng. Lưu ý: <strong>Chrome gửi âm thanh tới máy chủ của Google</strong> để làm việc đó — đó là cách Web Speech API hoạt động, không phải lựa chọn của phần mềm này. Nếu trình duyệt không nhận dạng được, một đoạn ghi âm ngắn của riêng lượt đó được gửi tới <strong>máy chủ của chính chương trình</strong>, chuyển thành chữ rồi bỏ đi — không lưu lại tệp nào.</td></tr>
+</table>
+<p>Không bản nào ghi âm liên tục hay giữ lại tệp âm thanh. Muốn tránh hoàn toàn việc gửi tiếng nói đi thì dùng hai bản điện thoại, hoặc gõ chữ.</p>
+<p>Từ chối quyền micro thì mọi thứ còn lại vẫn dùng được bình thường.</p>
+
+<h2>4. Không có camera, vị trí, quảng cáo hay theo dõi</h2>
+<p>Ứng dụng không xin quyền camera, vị trí, danh bạ, lịch, ảnh hay thông báo đẩy. Không có SDK quảng cáo, không có công cụ phân tích của bên thứ ba, không có mã theo dõi. Không có gì để mua trong ứng dụng.</p>
+
+<h2>5. Khách hàng trong bài là người tổng hợp</h2>
+<p>Mọi nhân vật, công ty, con số và tình huống trong phần mềm đều do tác giả nghĩ ra cho mục đích luyện tập. Không có dữ liệu khách hàng thật, không có số liệu kinh doanh thật, và không có khuôn mặt nào dựng theo người có thật.</p>
+
+<h2>6. Mô hình ngôn ngữ chạy ở đâu</h2>
+<p>Lời thoại của nhân vật do một mô hình ngôn ngữ <strong>chạy trên chính máy chủ của chương trình</strong> sinh ra. Câu bạn nói trong bài được gửi tới mô hình đó để nó đáp lại. Chúng tôi <strong>không</strong> gửi nội dung của bạn sang OpenAI, Google, Anthropic hay bất kỳ dịch vụ mô hình nào của bên thứ ba, và không dùng nội dung của bạn để huấn luyện mô hình.</p>
+
+<h2>7. Ai xem được kết quả của bạn</h2>
+<p>Người phụ trách lớp xem được kết quả của lớp mình. Học viên khác trong cùng lớp chỉ thấy tên hiển thị và điểm của bạn trong bảng xếp hạng. Không có ai ngoài lớp xem được, và chúng tôi không bán, không chia sẻ dữ liệu cho bất kỳ bên nào.</p>
+
+<h2>8. Giữ bao lâu, xoá thế nào</h2>
+<p>Kết quả được giữ trong suốt chương trình đào tạo. Muốn xoá tên hiển thị và toàn bộ kết quả của mình, bạn nhắn cho người phụ trách lớp hoặc gửi thư tới địa chỉ ở trên — chúng tôi xoá trong vòng 7 ngày. Hết chương trình, cả lớp được xoá.</p>
+
+<h2>9. Đường truyền</h2>
+<p>Mọi kết nối giữa ứng dụng và máy chủ đi qua HTTPS. Ứng dụng không tự mã hoá gì thêm ngoài phần hệ điều hành cung cấp.</p>
+
+<h2>10. Trẻ em</h2>
+<p>Phần mềm dành cho người đi làm, không hướng tới trẻ em và không thu thập dữ liệu của trẻ em.</p>
+
+<h2>11. Thay đổi</h2>
+<p>Có thay đổi thì trang này được cập nhật và ngày ở đầu trang đổi theo.</p>
+
+<hr>
+<p class="en"><strong>English summary.</strong> Sales Dojo is a practice app for enterprise IT salespeople. There is no sign-up: you join a cohort with an invite code and a display name you choose. The server stores that display name, your cohort, your per-session results and the proposal you write; the live conversation stays in memory only. On iPhone and Android, speech-to-text runs on the device and only the text is sent. In the web version the browser does it — on Chrome that means Chrome sends the audio to Google, which is how the Web Speech API works — and where the browser cannot, a short clip of that one turn goes to the program's own server, is turned into text and dropped. Nothing is recorded or kept. No camera, no location, no contacts, no ads, no third-party analytics, no tracking, nothing to buy. Every customer, company and figure in the app is invented. The language model behind the characters runs on the program's own server — your words are not sent to any third-party model provider and are not used for training. Your cohort's organiser sees your results; other learners see only your display name and score. To have your data deleted, write to <a href="mailto:vinhthaipham@gmail.com">vinhthaipham@gmail.com</a> and it is done within 7 days.</p>
+
+</body>
+</html>
