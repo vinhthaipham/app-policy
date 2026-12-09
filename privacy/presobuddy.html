@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PresoBuddy — Chính sách quyền riêng tư</title>
+<style>
+  :root { color-scheme: light dark; --ink: #16181d; --dim: #5b6372; --line: #d9dde4; --bg: #ffffff; }
+  @media (prefers-color-scheme: dark) { :root { --ink: #e8eaee; --dim: #a0a8b6; --line: #2b3038; --bg: #121419; } }
+  body { background: var(--bg); color: var(--ink); margin: 0 auto; padding: 32px 16px 72px; max-width: 46rem;
+         font: 16px/1.65 -apple-system, "Segoe UI", Roboto, system-ui, sans-serif; }
+  h1 { font-size: 1.6rem; margin: 0 0 4px; }
+  h2 { font-size: 1.1rem; margin: 32px 0 8px; }
+  p, li { margin: 8px 0; }
+  .sub { color: var(--dim); margin: 0 0 24px; }
+  table { border-collapse: collapse; width: 100%; margin: 12px 0; }
+  th, td { border: 1px solid var(--line); padding: 8px 10px; text-align: left; vertical-align: top; }
+  th { font-weight: 600; }
+  code { background: color-mix(in srgb, var(--ink) 8%, transparent); padding: 1px 5px; border-radius: 4px; }
+  hr { border: 0; border-top: 1px solid var(--line); margin: 48px 0 24px; }
+  .en { color: var(--dim); }
+</style>
+</head>
+<body>
+
+<h1>Chính sách quyền riêng tư — PresoBuddy</h1>
+<p class="sub">Áp dụng cho ứng dụng <code>com.btnmedia.present</code> (Android). Cập nhật: 09/12/2026.</p>
+
+<p>PresoBuddy chạy theo bài nói: bạn mở một tệp slide PDF, hoặc giơ máy chụp slide người khác đang chiếu, rồi bật micro — một nhân vật nhỏ chạy lên đứng cạnh đúng dòng chữ đang được nói tới. Ứng dụng do cá nhân Phạm Vĩnh Thái làm và phát hành. Liên hệ: <a href="mailto:vinhthaipham@gmail.com">vinhthaipham@gmail.com</a>.</p>
+
+<h2>1. Không có tài khoản</h2>
+<p>PresoBuddy không có đăng ký, không có đăng nhập. Chúng tôi không thu thập tên, số điện thoại, email hay danh bạ của bạn. Không có máy chủ nào của chúng tôi giữ dữ liệu của bạn, vì ứng dụng không gửi gì tới máy chủ của chúng tôi cả.</p>
+
+<h2>2. Dữ liệu nằm trên máy bạn</h2>
+<p>Những thứ sau được lưu trong bộ nhớ riêng của ứng dụng trên máy bạn và không được gửi đi nơi nào:</p>
+<ul>
+  <li>tệp slide PDF bạn mở, và vị trí các dòng chữ ứng dụng tính ra từ tệp đó;</li>
+  <li>ảnh slide bạn chụp bằng camera, và chữ đọc được từ ảnh;</li>
+  <li>lời nói đã nhận dạng thành chữ trong buổi nói đang diễn ra;</li>
+  <li>một bản ghi kỹ thuật (<code>trace.jsonl</code>) để bạn hoặc chúng tôi dò khi nhân vật chỉ sai — nó nằm trong bộ nhớ riêng của ứng dụng và chỉ rời khỏi máy nếu CHÍNH BẠN chủ động lấy nó ra.</li>
+</ul>
+<p>Gỡ ứng dụng là xoá hết những thứ này.</p>
+
+<h2>3. Micro và việc nhận dạng tiếng nói</h2>
+<p>Đây là điểm quan trọng nhất của ứng dụng này, nên nói rõ:</p>
+<ul>
+  <li><strong>Android 13 trở lên:</strong> ứng dụng dùng bộ nhận dạng <em>chạy trên máy</em> của hệ điều hành (<code>createOnDeviceSpeechRecognizer</code>). Tiếng nói <strong>không rời khỏi máy</strong>. Máy cần có sẵn gói ngôn ngữ tải về (tiếng Việt, tiếng Anh) trong cài đặt hệ thống.</li>
+  <li><strong>Android 12 trở xuống:</strong> hệ điều hành không có bộ nhận dạng trên máy dùng được theo cách này, nên ứng dụng gọi bộ nhận dạng tiếng nói của hệ thống. Trên hầu hết máy Android, bộ đó là của Google và <strong>có thể gửi đoạn tiếng lên máy chủ của Google</strong> để nhận dạng. Việc đó nằm ngoài tầm kiểm soát của ứng dụng, và chịu chính sách quyền riêng tư của Google.</li>
+</ul>
+<p>Micro chỉ bật khi bạn bấm bật, và tắt khi bạn bấm tắt. Ứng dụng không ghi âm nền. Ứng dụng <strong>không lưu tệp âm thanh</strong> — chỉ giữ phần chữ đã nhận dạng của buổi nói đang diễn ra.</p>
+
+<h2>4. Camera</h2>
+<p>Camera chỉ bật ở chế độ nghe người khác trình bày, và chỉ để chụp slide trên màn chiếu. Việc đọc chữ trong ảnh do thư viện nhận dạng chữ <strong>chạy trên máy</strong> (ML Kit, bản đóng gói sẵn trong ứng dụng) thực hiện; ảnh không được gửi đi đâu. Ứng dụng không nhận diện khuôn mặt.</p>
+<p>Khi bạn hạ máy xuống, cảm biến tư thế của máy tắt camera — tức khi bạn không giơ máy thì camera không chạy.</p>
+
+<h2>5. Quyền ứng dụng xin</h2>
+<ul>
+  <li><strong>Micro</strong> — nghe bài nói để biết đang nói tới dòng nào.</li>
+  <li><strong>Camera</strong> — chụp slide người khác đang chiếu.</li>
+  <li><strong>Tệp</strong> — mở tệp slide PDF bạn chọn.</li>
+  <li><strong>Cảm biến chuyển động</strong> — biết bạn đang giơ máy hay hạ máy, để bật/tắt camera. Không cần cấp quyền riêng và không dùng vào việc gì khác.</li>
+</ul>
+<p>Bạn có thể từ chối hoặc thu lại từng quyền trong cài đặt hệ thống; phần nào dùng quyền đó sẽ ngừng hoạt động, phần còn lại vẫn chạy.</p>
+
+<h2>6. Ứng dụng không dùng mạng</h2>
+<p>PresoBuddy <strong>không xin quyền truy cập Internet</strong>: quyền đó bị gỡ khỏi bản phát hành (các thư viện ứng dụng dùng có khai quyền này, và bản dựng gỡ nó ra). Bản phát hành còn một quyền liên quan tới mạng là <code>ACCESS_NETWORK_STATE</code>, do một thư viện mang vào: nó chỉ cho biết máy có mạng hay không, <em>không</em> mở được kết nối nào. Ứng dụng không có quảng cáo, không có công cụ theo dõi hay đo đếm hành vi của bên thứ ba, không gửi báo cáo sử dụng, không bán và không chia sẻ dữ liệu của bạn cho bất kỳ ai.</p>
+
+<h2>7. Trẻ em</h2>
+<p>Ứng dụng không nhắm tới trẻ em dưới 13 tuổi và không cố ý thu thập dữ liệu của trẻ em.</p>
+
+<h2>8. Xoá dữ liệu</h2>
+<p>Vì không có tài khoản và không có dữ liệu của bạn trên máy chủ nào, cách xoá là gỡ ứng dụng khỏi máy; slide, ảnh chụp và bản ghi kỹ thuật đi theo. Nếu bạn muốn hỏi thêm, viết thư tới <a href="mailto:vinhthaipham@gmail.com">vinhthaipham@gmail.com</a>.</p>
+
+<h2>9. Thay đổi</h2>
+<p>Khi chính sách thay đổi, trang này được cập nhật và ngày ở đầu trang đổi theo.</p>
+
+<hr>
+</body>
+</html>
